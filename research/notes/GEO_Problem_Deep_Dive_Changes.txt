@@ -1,0 +1,29 @@
+Problem Deep Dive — text changes and price verification
+Checked: 23 November 2026
+
+Updated the named Problem Deep Dive slide, now slide 6 in the expanded 11-slide deck. The one-slide PNG/PDF contains only this slide.
+
+PRICE CHANGES: NONE
+Comet X Lows SNOW: ₹4,299 before coupons.
+Gully Labs Baaz Faris Black: ₹4,290 before coupons.
+Both prices were rechecked on their official product pages. Checkout promotions were excluded as requested.
+
+CORRECTION
+“Page gives a foot-length size chart only” became “Foot-length chart plus general sizing advice.” Gully also publishes between-size and true-to-size advice. The reviewed text still did not provide model-specific wide-foot guidance. This does not mean the shoe is unsuitable.
+
+SHORTENED OR REPHRASED TEXT
+1. “Page describes a wide, roomy toe box and broad-foot fit” → “Page claims a roomy toe box and broad-foot fit.” Retains that this is the brand's claim.
+2. “No model-specific wide-foot guidance in reviewed text” → “No model-specific wide-foot guidance found in reviewed text.” Clarifies the scope of the finding.
+3. “Add: a fit FAQ or model-specific measurements, only if verified” → “Add: verified fit FAQs or model-specific measurements.”
+4. “Avoid: do not invent a 2E width rating or copy Comet's claim” → “Avoid: inventing a 2E rating or copying Comet’s claim.”
+5. “For the manager: a precise page, evidence and an owner for the next task” → “For the manager: a page, evidence and owner for next steps.”
+6. “For the GEO platform: a repeatable workflow that may support a paid subscription” → “For the GEO platform: repeatable work that may support paid subscriptions.”
+7. “Boundary: if both pages already answer the question, keep monitoring or check other sources. Do not force an edit.” → “Boundary: if both pages answer, monitor or check other sources. Do not force an edit.”
+8. Evidence-status footer changed only the comma after “pages” to a semicolon and added a line break.
+9. Title uses typographic apostrophes; wording otherwise retained. “Ours” represents the hypothetical Gully marketing-manager perspective, not an affiliation.
+
+All bullet text is at most 12 words. All text is at least 10pt. The investigation/causality caveat, no-fit-test qualifier and suitability caveat remain visible. The ₹ symbols render correctly in the changed slide and the other deck slide containing currency. The PDF preview uses the checked slide image; it is not an editable PDF or a test of PowerPoint's own export renderer.
+
+OFFICIAL SOURCES
+https://www.wearcomet.com/products/x-lows-snow
+https://gullylabs.com/products/gully-number-001-baaz-faris-black-men

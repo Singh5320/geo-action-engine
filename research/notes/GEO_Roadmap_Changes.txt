@@ -1,0 +1,20 @@
+ROADMAP — WORDING CHANGES
+
+Updated Feature Prioritization and Roadmap, now slide 8 in the expanded 11-slide deck.
+
+Table wording: unchanged from the original deck. Every cell contains at most 6 whitespace-separated words, below the requested limit of 10. All five stages and date ranges are retained.
+
+Pilot gate:
+- “Target at least 6 brands completing” became “Target: at least 6 brands finish”.
+- “3 accepting a paid renewal offer” became “3 accept a paid renewal offer”.
+- “These are proposed targets, not results” became the single separate label “Proposed targets, not results.”
+- 10 brands, 5 pages each, at least 6 completions and 3 paid renewal acceptances are unchanged.
+
+What we defer:
+- Removed “and” before “large integrations” to match the requested compact list.
+- Expanded “model/search costs” to “model and search costs” for clarity.
+- All deferred items, interviews with non-completers, repeat-use requirement and contribution condition remain.
+
+The title was replaced with the requested takeaway. Added the two requested horizon labels, legend and coral Gate marker between Month 3 and Months 4–6. No revenue figures, prices, stages or features were added. No source line was added.
+
+The slide uses native editable tables, text and shapes. The one-slide PDF is an image-based preview of the visually checked slide. Typography, verification and completion wording were checked for missing letters; this does not certify PowerPoint's separate export renderer.

@@ -1,0 +1,33 @@
+FEATURE DESIGN — SHORTENED WORDING
+
+The named Feature Design slide is slide 7 in the expanded 11-slide deck. The full original step descriptions remain in its speaker notes. No new feature was added.
+
+1. Question selection — 13 words
+Import reviews/support-chat questions; deduplicate within 30 days; filter purchase intent; rank observed frequency.
+Shortens the import, duplicate grouping, 30-day window, intent filter and ranking instructions.
+
+2. Repeated checks — 11 words
+Repeat locked questions; save exact answers, failures, timestamps and source URLs.
+The original setup instruction to choose brand, competitors, assistants, India and English remains in the speaker notes. It could not fit alongside all retained evidence fields within the 14-word card limit.
+
+3. Evidence review — 14 words
+Label recommendations, mentions only or omissions; inspect original answers; compare own-page and competitor text.
+Shortens the three-category classification, original-answer inspection and page-text comparison instructions.
+
+4. Product verification — 11 words
+Assign gap to manager; save product-team confirmation; reject unsupported fit claims.
+Shortens the manager task, product-team verification and saved-confirmation instructions.
+
+5. Published edit record — 13 words
+Save URL, old/new text, owner and publish date; suggestions alone aren’t completed fixes.
+“Page URL” becomes “URL”; “original text, new text” becomes “old/new text”; “publication date” becomes “publish date.”
+
+6. Matched follow-up — 14 words
+Match question, assistant, search mode, market, language, repeats; measure verified-detail accuracy and recommendation rate.
+“Repeat count” becomes “repeats”; “accurate use of the verified detail” becomes “verified-detail accuracy.”
+
+CONTROL AND OUTPUTS
+The requested Manager stays in control sentence is unchanged. The original output sentence is separated into Evidence-backed task, Saved edit and Comparison report.
+
+VALIDATION
+Every card body is at most 14 whitespace-separated words. Full instructions are retained in speaker notes. The slide uses editable text and native shapes; the PDF preview uses its rendered image. The title, Question selection and Product verification were visually checked for missing letters. No source line was added.

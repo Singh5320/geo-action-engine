@@ -1,0 +1,38 @@
+BUSINESS MODEL, MONETIZATION AND METRICS — CHANGES
+
+Updated the named monetization slide, now slide 11 in the expanded deck.
+
+PRICES ADDED AT THE USER'S REQUEST
+Starter/Pilot: ₹6,000–8,000 per month, 5 pages.
+Growth: ₹20,000–25,000 per month, 25 pages.
+Enterprise: custom page allowance, custom quote.
+The two numerical ranges are labelled once as a price hypothesis to test through paid offers. No currency conversion, revenue forecast or margin estimate was added.
+
+BENCHMARKS RECHECKED 23 NOVEMBER 2026
+Peec AI Starter: $95/month, monthly billing.
+https://peec.ai/pricing
+Otterly Lite: €29/month as displayed on its pricing page.
+https://otterly.ai/pricing
+These prices are in different currencies and have different product allowances. No INR equivalent is asserted.
+
+SHORTENED / REPHRASED TEXT
+- “Starter / pilot: 5 product pages, guided setup and manual follow-up” was split across the tier name, “5 pages” allowance and “Guided setup, manual follow-up” description.
+- Growth and Enterprise sentences were similarly separated into the allowance, features and price fields; no feature was removed.
+- “Each tracked page includes one baseline and one follow-up against a competitor page” became “Each tracked page: one baseline and one follow-up against a competitor page.”
+- “Quote the price before extra checks” became “Extra checks are quoted before they run.”
+- “Compare the task with their current GEO tool” became “Compare tasks with their current GEO tool.”
+- Risks and mitigations were split into aligned columns. All four risk categories and responses remain unchanged in meaning.
+- Removed the old “Proposed, not validated” closing box to avoid repeating the hypothesis label. The user-supplied title and roadmap milestone carry the expansion condition.
+- The roadmap reference was corrected from “see slide 6” to “see slide 8”, its position in the expanded 11-slide deck.
+
+RETAINED NUMBERS AND DEFINITIONS
+All six original metric definitions remain unchanged. Each definition is no more than 9 whitespace-separated words.
+Starter 5 pages, Growth 25 pages, Enterprise custom.
+ChatGPT + Perplexity; 2 questions, 10 usable answers, 2 rounds.
+80 usable answers per page, 400 across 5 pages.
+Retention: eligible paid brands renewing at 90 days.
+Commercial pilot milestone: 3 paid renewal offers accepted out of 10 brands. The roadmap also retains its separate requirement for at least 6 brands to finish an edit and follow-up.
+Failed runs remain included in model/search cost accounting, with support and acquisition costs included in profitability assessment.
+
+DESIGN AND VALIDATION
+Leading and lagging pills classify existing metrics; they add no new metrics or values. The full slide fits without splitting; minimum text size is 10pt. Text, shapes and the metrics table remain editable in the deck. The ₹ symbols, Retention, Mitigation and prices were visually checked. The one-slide PDF is an image-based preview of that rendering, not a separate PowerPoint-export test.

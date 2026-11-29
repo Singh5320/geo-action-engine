@@ -1,0 +1,22 @@
+MVP AND WIREFRAMES — WORDING CHANGES
+
+Updated the named choose/inspect/verify slide, now slide 9 in the expanded 11-slide deck.
+
+SHORTENED TEXT
+1. Opportunity caption: “Choose page and assistant; first-party question frequency sets priority. No frequency data has been invented.” (15 words)
+2. Answer-evidence caption: “Inspect original answers and citations. Bare mentions or uncertain fit statements do not count as recommendations.” (16 words)
+3. Verification caption: “Confirmation is pending in this mockup. No real Gully Labs claim has been verified or published by us.” (18 words; the requested caption is unchanged.)
+4. Original “Market: India · English” and “Assistant: ChatGPT” were combined into “India, English | ChatGPT” beneath “Brand: Gully Labs,” as requested for the compact header.
+5. Original “Priority: pending customer-question frequency data” became the requested “Priority: pending question-frequency data.”
+6. Original “3 omit the brand” became the requested pill “3 omit.”
+7. “ILLUSTRATIVE DATA” inside the evidence screen was replaced by the single top-right “Illustrative mockup” tag. The requested evidence-boundary footer remains.
+
+RETAINED
+10 usable answers; 1 failed; 4 recommend, 3 mention only, 3 omit. 4 + 3 + 3 = 10.
+The synthetic answer #03 wording, baseline date 01 Nov 2026, candidate, reason, owner, status, action, confirmation requirement, edit-record fields and all three button labels are unchanged except layout and punctuation.
+Both callout sentences are exactly as requested. No wireframe URL was present in the original slide, so no link was invented.
+
+DESIGN AND CHECKS
+Sampled phone-frame grey-blue: #9DACBA. Other sampled palette tokens: beige #EEDCC8, green #B5D4A5, blue-grey #D3E1E3, coral #F36C62. White UI interiors as requested. Editable native shapes and text, with no photographs or stock icons.
+The callout bubbles sit between the screens and their captions, keeping all three panels equal-sized and the UI readable. Coral arrows point to the quote and verification button.
+Rendered text was visually checked for Question, Verification, Action, mention and ₹5,000. No missing letters observed. The PDF is an image-based preview of that checked rendering, not a separate PowerPoint-export test.

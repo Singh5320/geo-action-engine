@@ -1,0 +1,30 @@
+RECHECK AND MEASURE — TEXT AND LAYOUT CHANGES
+
+Updated the named recheck-and-measure slide, now slide 10 in the expanded 11-slide deck.
+
+SHORTENED / REPHRASED TEXT
+- “The illustrative change is +20 percentage points. It does not establish causation. AI answers and external sources can change independently of a page edit.” became the requested “+20 percentage points. This does not establish causation. AI answers and outside sources can change on their own.”
+- “Brand omitted” became “Omitted” in the chart legend.
+- “Correct verified-detail use” became the requested “Accurate use of the verified detail (out of 10)*.”
+- “Do not add the overlapping metrics to these totals” became the requested “Do not add them to the 10 totals.”
+- Separate matched-condition lines were combined into the requested two-line caption (16 words).
+- The old table's “Illustrative result” heading was removed. The label appears once in the top-right tag and once in the footer only.
+- Edit status moved from the screen to the footer: “Edit status: published (demo only).”
+- The original “An unordered list has no winner” rule is retained in the measurement strip.
+- Title replaced with the requested takeaway. No source line added.
+
+NUMBER AND SCALE CHECKS
+Before: 4 recommendations + 3 mentions only + 3 omissions = 10.
+After: 6 recommendations + 2 mentions only + 2 omissions = 10.
+Each unit is 48 pixels. Each complete bar is 480 pixels wide.
+Segment widths: before 192/144/144 pixels; after 288/96/96 pixels.
+Failures excluded: 1 before, 1 after.
+Recommendation rate: 40% to 60%, a 20-percentage-point difference.
+Explicit first choice: 1/10 to 2/10, a subset of recommendations.
+Accurate verified-detail use: 1/10 to 4/10, overlapping the answer categories.
+No new metric, date, percentage, result or causal claim was introduced.
+
+DESIGN AND VALIDATION
+The brief had conflicting instructions about before/after colors and category colors. The specific stacked-bar specification was followed: recommend coral, mention-only blue-grey, omitted sampled grey, identical across both bars. This preserves the meaning of the single category legend.
+The ring outlines are decorative number badges, not proportion charts. The chart uses native editable rectangles only. Text and other shapes are editable in the deck.
+The slide render was checked for missing letters and clipped text. The PDF is an image-based preview of that rendering, not a separate PowerPoint-export test.
